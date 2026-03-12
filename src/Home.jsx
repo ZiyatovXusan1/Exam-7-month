@@ -100,7 +100,7 @@ toast.success("Product edited successfully");
                 <h1 className="text-red-500 font-bold"><span className="text-green-400">Title:</span> {product.title}</h1>
                 <p className="text-red-500 font-bold"><span className="text-green-400">Price: $</span>{product.price}</p>
 
-                <Link to={`/categories/${product.id}`}>
+                <Link to={`/productDetails/${product.id}`}>
                   <button className="border hover:cursor-pointer bg-red-600 text-green-300 rounded-[10px] w-full py-1">
                     View Product
                   </button>

@@ -2,8 +2,9 @@ import axios from "axios";
 import React, { useEffect, useState } from "react";
 import { Mosaic } from "react-loading-indicators";
 import { Link, useNavigate, useParams } from "react-router-dom";
+import backToProductsImg from '../back.png'
 
-function Categories() {
+function ProductDetails() {
   const { id } = useParams();
   const [clickedProduct, setClickedProduct] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -32,6 +33,7 @@ function Categories() {
     <div className="max-w-[1300px] m-auto">
       <Link to="/">
         <h1 className=" mt-3 text-4xl text-red-600 font-bold pb-[10px]">
+          <img src={backToProductsImg} alt="" className="inline"/>
           Back to products
         </h1>
       </Link>
@@ -64,4 +66,4 @@ function Categories() {
   );
 }
 
-export default Categories;
+export default ProductDetails;

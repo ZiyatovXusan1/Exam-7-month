@@ -1,8 +1,8 @@
 import React from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Home from "./Home";
-import Categories from "./components/Categories";
 import Header from "./components/Header";
+import ProductDetails from "./components/ProductDetails";
 
 function App() {
   return (
@@ -10,7 +10,7 @@ function App() {
       <Header />
       <Routes>
         <Route path="/" element={<Home />}></Route>
-        <Route path="/categories/:id" element={<Categories />}></Route>
+        <Route path="/productDetails/:id" element={<ProductDetails />}></Route>
       </Routes>
     </BrowserRouter>
   );
