@@ -50,10 +50,10 @@ function Home() {
           ...formData,
         };
       }
-toast.success("Product edited successfully");
       return item;
     });
-
+    
+    toast.success("Product edited successfully");
     setProduct(updatedProducts);
     setShowModal(false);
   };

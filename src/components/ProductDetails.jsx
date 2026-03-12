@@ -43,13 +43,8 @@ function ProductDetails() {
           <div className="p-4 h-[150px] flex flex-col justify-between">
             <h1>{clickedProduct.title}</h1>
             <p>Price: ${clickedProduct.price}</p>
-            <Link to={`/categories/${clickedProduct.id}`}>
-              <button className="border rounded-[10px] bg-transparent text-center w-full py-1">
-                View Product
-              </button>
-            </Link>
           </div>
-          <div className="px-4 flex justify-between pb-[10px]">
+          <div className="px-4 flex justify-between">
             <button className="bg-green-600 text-white border rounded py-[3px] px-[20px]">
               Edit
             </button>
